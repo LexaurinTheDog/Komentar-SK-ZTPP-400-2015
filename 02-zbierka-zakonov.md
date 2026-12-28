@@ -32,6 +32,11 @@ Odsek 4 garantuje bezplatný prístup k elektronickej podobe prostredníctvom Sl
 
 Príklad: Súkromná právna databáza môže sprístupňovať texty zákonov, nesmie sa však označovať názvom, ktorý by používateľa uviedol do omylu, že ide o úradnú elektronickú podobu zbierky zákonov, a nesmie používať záhlavie zbierky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Stk/23/2022](https://obcan.justice.sk/content/public/item/3fd3c973-5226-4651-8b74-8bf68ab4e0f2) — 31. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-23-2022.md)
+  > „Samotná skutočnosť, že žalobca upozornil krajský súd na prijatú legislatívnu zmenu, totiž nemá právnu relevanciu, pretože platí, že súd jednak pozná právo (iura novit curia) a súčasne zákon, ktorý sa ako právny predpis povinne uverejnením vyhlasuje v Zbierke zákonov § 12 ods. 1 písm. a) zákona č. 400/2015 Z.z. o tvorbe právnych predpisov a o Zbierke zákonov Slovenskej republiky a o zmene a doplnení niektorých zákonov, je v zmysle § 15 daného zákona „známym každému, koho sa to týka“.“
+
 ### § 13 — Iné akty
 
 **Znenie predpisu:**
@@ -62,6 +67,11 @@ Písmeno f) robí z výpočtu otvorený katalóg – osobitný zákon môže ur�
 
 Právny význam zaradenia medzi iné akty spočíva najmä v § 19 ods. 3: iné akty nenadobúdajú „platnosť a účinnosť“, ale záväznosť, a to dňom vyhlásenia; v ten deň začínajú plynúť aj lehoty v nich ustanovené. Príslušnosť na podanie žiadosti o vyhlásenie iných aktov upravuje § 21 ods. 1 písm. a), b), f), h) a i).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/176/2018](https://obcan.justice.sk/content/public/item/f31ca823-a662-4e2f-b131-fe7518a3f924) — 29. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-176-2018.md)
+  > „Nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 11/2016 zo 7. februára 2018 bol v Zbierke zákonov Slovenskej republiky vyhlásený pod č. 271/2018 Z.z. (až) dňa 27. septembra 2018, teda až týmto dňom nadobudol záväznosť (§ 19 ods. 3 s použitím § 13 písm. a/ zák. č. 400/2015 Z.z. o tvorbe právnych predpisov a o Zbierke zákonov Slovenskej republiky v znení neskorších právnych predpisov). Inak povedané, uvedený nález Ústavného súdu Slovenskej republiky nebol v dobe rozhodovania prvoinštančného i odvolacieho súdu záväzný.“
+
 ### § 14
 
 **Znenie predpisu:**
@@ -81,6 +91,13 @@ Ustanovenie je výslovne uvedené ako výnimka z pravidla o zhodnom obsahu elekt
 Paragraf 15 zakotvuje zákonnú domnienku všeobecnej známosti obsahu zbierky zákonov. O všetkom, čo bolo v zbierke vyhlásené, sa má za to, že sa dňom vyhlásenia stalo známym každému, koho sa to týka. Ide o publikačný predpoklad, na ktorom stojí zásada, že neznalosť práva neospravedlňuje: adresát sa nemôže úspešne brániť tým, že vyhlásený predpis nepoznal.
 
 Domnienka sa vzťahuje na všetky tri kategórie obsahu zbierky (právne predpisy, iné akty, akty medzinárodného práva) a viaže sa na deň vyhlásenia, nie na deň účinnosti. Nadväzuje na ňu § 19, podľa ktorého právne predpisy dňom vyhlásenia nadobúdajú platnosť a iné akty záväznosť. Pri opatreniach vyhlasovaných oznámením (§ 18) sa domnienka týka obsahu oznámenia; preto zákon ukladá vydavateľovi opatrenia zabezpečiť prístup k jeho úplnému zneniu odo dňa vyhlásenia (§ 18 ods. 4).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/7/2024](https://obcan.justice.sk/content/public/item/da93a4e9-0479-4131-aba1-bd188dfc2458) — 6. 8. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Stk-7-2024.md)
+  > „V právnom poriadku Slovenskej republiky platí fikcia, že o všetkom, čo bolo vyhlásené v zbierke zákonov platí, že je to známe každému, koho sa to týka“
+  >
+  > „Na túto fikciu nadväzuje princíp, podľa ktorého neznalosť zákona/práva neospravedlňuje (ignorantia juris non excusat). Je pritom zodpovednosťou každého, aby sa aktívne zaujímal o ochranu a výkon svojich práv, uplatňoval svoje procesné oprávnenia včas, s dostatočnou starostlivosťou a predvídavosťou (vigilantibus iura scripta sunt).“
 
 ### § 16
 
@@ -241,6 +258,11 @@ Odsek 4 rozlišuje medzinárodnú a vnútroštátnu rovinu. Platnosť aktu sa sp
 Odsek 7 vyžaduje vyhlásenie úplného znenia pri zmluvách s prednosťou pred zákonmi (s informáciou o rozhodnutí parlamentu) a pri zmluvách vyžadujúcich súhlas Národnej rady Slovenskej republiky pred ratifikáciou; pri ostatných rozhoduje o úplnom znení ministerstvo zahraničných vecí (odsek 8). Odsek 9 upravuje jazyk: vyhlasuje sa autentické znenie, a ak ním nie je štátny jazyk, aj preklad; pri viacerých cudzích autentických jazykoch stačí jeden, vždy však ten, ktorý rozhoduje pri rozdielnom výklade. Odsek 10 ukladá ústredným orgánom a Národnej banke Slovenska zabezpečiť prístup na nazretie k aktom, ktorých úplné znenie sa neuverejnilo.
 
 Odsek 11 umožňuje oznámením uverejniť aj iné skutočnosti – zánik platnosti zmluvy, výhrady a vyhlásenia Slovenskej republiky alebo konsolidované znenie aktu. Odsek 12 zjednodušuje postup pri zmluvách vyhlásených v Úradnom vestníku Európskej únie: v zbierke sa uverejní len oznámenie s dňom platnosti a odkazom na príslušné vydanie úradného vestníka, a to aj vtedy, ak by inak podľa odseku 7 bolo potrebné úplné znenie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoR/16/2025](https://obcan.justice.sk/content/public/item/49db1454-1cc2-4639-b195-766ca00c265b) — 28. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4CdoR-16-2025.md)
+  > „Uvedená medzinárodná zmluva nadobudla pre Slovenskú republiku platnosť tridsiaty deň po uložení jej vlastnej ratifikačnej listiny, teda 25. júna 2010 (pozri čl. 45 ods. 2 Dohovoru o právach osôb so zdravotným postihnutím v spojení s § 20 ods. 4 zákona č. 400/2015 Z. z. o tvorbe právnych predpisov a o Zbierke zákonov Slovenskej republiky a o zmene a doplnení niektorých zákonov v znení neskorších predpisov). Zároveň ide o medzinárodnú zmluvu, ktorá má v súlade s čl. 7 ods. 5 ústavy prednosť pred zákonmi.“
 
 ### § 21 — Vyhlasovanie v zbierke zákonov
 

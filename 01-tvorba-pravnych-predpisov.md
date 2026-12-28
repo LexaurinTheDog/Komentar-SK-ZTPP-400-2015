@@ -86,6 +86,11 @@ Odsek 5 obmedzuje neurčité pojmy na rozsah nevyhnutný na dosiahnutie účelu 
 
 Príklad: Ak návrh zákona chce použiť pojem „podnik“ v inom význame, než aký má v inom zákone, musí podľa odseku 4 tento iný význam výslovne vymedziť; ak by to nebolo nevyhnutné, je vhodnejšie zvoliť odlišný pojem.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/70/2025](https://obcan.justice.sk/content/public/item/12c254cb-ec80-4431-bb22-81e9ec900ef5) — 30. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-70-2025.md)
+  > „Najvyšší správny súd v prvom rade aj v kontexte na námietky vznesené žalobcom v podanej kasačnej sťažnosti uvádza, že je potrebné rozlišovať pojem „uznať“ chorobu z povolania (§ 8 ods. 2 písm. a/ zákona č. 461/2003 Z.z.) a pojem „zistiť“ chorobu z povolania (§ 83 a § 84 veta posledná zákona č. 461/2003 Z.z.), keď tieto pojmy používa sám zákonodarca, a teda nemožno im priznať rovnaký účel a význam, keďže v opačnom prípade by bol použil iba jeden z nich, čo napokon zodpovedá aj princípom tvorby právnych predpisov (bližšie pozri § 3 zákona č. 400/2015 Z.z. o tvorbe právnych predpisov a o Zbierke zákonov Slovenskej republiky a o zmene a doplnení niektorých zákonov v znení neskorších predpisov).“
+
 ### § 4 — Obsah právneho predpisu
 
 **Znenie predpisu:**
@@ -107,6 +112,12 @@ Odsek 3 je kľúčovým obmedzením vykonávacích predpisov. Vykonávacím pred
 Odsek 4 zakazuje preberať do predpisu ustanovenia iného predpisu; namiesto toho sa použije odkaz na tento predpis alebo na priamo záväzný akt Európskej únie. Cieľom je zabrániť duplicite, ktorá by pri neskorších zmenách viedla k rozporom medzi „originálom“ a „kópiou“.
 
 Príklad: Ministerská vyhláška, ktorá by nad rámec zákona zaviedla novú ohlasovaciu povinnosť pre podnikateľov, by bola v rozpore s odsekom 3, ak by zákon túto povinnosť nepredvídal.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Svzn/2/2015](https://obcan.justice.sk/content/public/item/47474a9d-5e99-4401-9e7a-e67fdc5c6b0d) — 25. 1. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Svzn-2-2015.md)
+  > „V odseku 1 sú uvedené základné požiadavky na právny predpis z hľadiska jeho obsahu. Význam a zmysel regulácie tvorby práva spočíva najmä v tom, aby sa právny poriadok utváral ako usporiadaný systém všetkých jeho prvkov a aby bola dosiahnutá ich bezrozpornosť. Právny predpis musí byť zrozumiteľný, terminologicky presný, jednotný a musí byť z neho zrejmé, čo sa ním má dosiahnuť. Stručnosť právneho predpisu znamená, že právny predpis má byť formulovaný jednoznačne, výstižne, zrozumiteľne a presne s jednoduchými a jednoznačnými vetami bez používania dlhých, komplikovaných a nezrozumiteľných súvetí. Bezrozpornosť sa týka nielen vzájomnej bezrozpornosti medzi právnymi predpismi, ale aj vnútornej bezrozpornosti právnym noriem jednotlivého právneho predpisu.“
+  *Poznámka:* Rozhodnutie sa týkalo preskúmania súladu všeobecne záväzného nariadenia obce so zákonom.
 
 ### § 5 — Systematika členenia právneho predpisu
 
@@ -161,6 +172,13 @@ Odsek 2 pripúšťa hromadnú novelizáciu viacerých predpisov jedným predpiso
 Odsek 4 zakazuje novelizovať prechodné a zrušovacie ustanovenia, ktoré už nadobudli účinnosť, pretože ich účinok sa už vyčerpal. Výnimkou sú prechodné ustanovenia, v ktorých ešte neuplynula lehota na uplatnenie práva alebo splnenie povinnosti; tie možno meniť, kým je lehota otvorená.
 
 Príklad: Ak zrušovacie ustanovenie novely zrušilo určitú vyhlášku a nadobudlo účinnosť, neskoršia novela ho nemôže „vrátiť“ zmenou textu zrušovacieho ustanovenia; ak má úprava znovu platiť, musí sa prijať nanovo.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/41/2023](https://obcan.justice.sk/content/public/item/a3a07382-05e5-4b19-9c6c-ae64ad943169) — 28. 8. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-41-2023.md)
+  > „najvyšší správny súd uvádza, že prijatím ustanovenia čl. III zákona č. 175/1999 Z. z. došlo k doplneniu zákona č. 229/1991 Zb. o nové ustanovenie § 11 ods. 1 písm. g). Nadobudnutím účinnosti zákona č. 175/1999 Z. z. (dňa 1. augusta 1999) toto ustanovenie (čl. III) vyvolalo účinok, a teda zmenilo znenie zákona č. 229/1991 Zb., pričom ustanovenie § 11 ods. 1 písm. g) zákona č. 229/1991 Zb. sa stalo jeho integrálnou súčasťou. „Zrušenie“ ustanovenia § 11 ods. 1 písm. g) zákona č. 229/1991 Zb. nepochybne predstavuje zmenu, a teda faktickú novelizáciu zákona č. 229/1991 Zb. Podľa § 6 ods. 1 zákona č. 400/2015 Z. z. … novelizácia právneho predpisu sa vykonáva formou priamej novelizácie.“
+  >
+  > „Nestotožnil sa so záverom navrhovateľa, že úmyslom zákonodarcu zrušujúceho zákon č. 175/1999 Z. z. bola aj faktická novelizácia … zákona č. 229/1991 Zb.“
 
 ### § 7 — Náležitosti návrhu právneho predpisu
 

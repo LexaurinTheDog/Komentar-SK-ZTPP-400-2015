@@ -36,7 +36,7 @@ Prvá kapitola spája úvodné ustanovenie s prvou časťou, pretože výnimka v
 
 ## Metóda
 
-Doslovné znenie bolo prevzaté strojovo z oficiálneho portálu Slov-Lex. Uložené HTML je zabezpečené kontrolným súčtom SHA-256 a zhoda textu so zdrojom je overená automaticky. Výklad vychádza výlučne z textu zákona a jeho poznámok pod čiarou, bez komerčných právnych databáz. Iné predpisy sa spomínajú len tak, ako ich uvádza samotný zákon. **Judikatúra nie je súčasťou tejto verzie.** Fiktívne príklady slúžia len na ilustráciu.
+Doslovné znenie bolo prevzaté strojovo z oficiálneho portálu Slov-Lex. Uložené HTML je zabezpečené kontrolným súčtom SHA-256 a zhoda textu so zdrojom je overená automaticky. Výklad vychádza výlučne z textu zákona a jeho poznámok pod čiarou, bez komerčných právnych databáz. Iné predpisy sa spomínajú len tak, ako ich uvádza samotný zákon. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Fiktívne príklady slúžia len na ilustráciu.
 
 ## Licencia
 
