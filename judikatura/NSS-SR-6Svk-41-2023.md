@@ -20,7 +20,7 @@
 
 > „najvyšší správny súd uvádza, že prijatím ustanovenia čl. III zákona č. 175/1999 Z. z. došlo k doplneniu zákona č. 229/1991 Zb. o nové ustanovenie § 11 ods. 1 písm. g). Nadobudnutím účinnosti zákona č. 175/1999 Z. z. (dňa 1. augusta 1999) toto ustanovenie (čl. III) vyvolalo účinok, a teda zmenilo znenie zákona č. 229/1991 Zb., pričom ustanovenie § 11 ods. 1 písm. g) zákona č. 229/1991 Zb. sa stalo jeho integrálnou súčasťou. „Zrušenie“ ustanovenia § 11 ods. 1 písm. g) zákona č. 229/1991 Zb. nepochybne predstavuje zmenu, a teda faktickú novelizáciu zákona č. 229/1991 Zb. Podľa § 6 ods. 1 zákona č. 400/2015 Z. z. … novelizácia právneho predpisu sa vykonáva formou priamej novelizácie.“
 >
-> „Nestotožnil sa so záverom navrhovateľa, že úmyslom zákonodarcu zrušujúceho zákon č. 175/1999 Z. z. bola aj faktická novelizácia … zákona č. 229/1991 Zb.“
+> „Nestotožnil sa so záverom navrhovateľa, že úmyslom zákonodarcu zrušujúceho zákon č. 175/1999 Z. z. bola aj faktická novelizácia zákona č. 229/1991 Zb.“
 
 ## Citované v komentári
 

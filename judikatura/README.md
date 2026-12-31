@@ -7,7 +7,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 7 rozhodnutí, 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
 | NS SR | [4CdoR/16/2025](NS-SR-4CdoR-16-2025.md) | 28. 5. 2026 | uznesenie | § 20 | [NS-SR-4CdoR-16-2025.md](NS-SR-4CdoR-16-2025.md) |
-| NS SR | [5Cdo/176/2018](NS-SR-5Cdo-176-2018.md) | 29. 1. 2019 | rozsudok | § 13 | [NS-SR-5Cdo-176-2018.md](NS-SR-5Cdo-176-2018.md) |
+| NS SR | [5Cdo/176/2018](NS-SR-5Cdo-176-2018.md) | 29. 1. 2019 | uznesenie | § 13 | [NS-SR-5Cdo-176-2018.md](NS-SR-5Cdo-176-2018.md) |
 | NS SR | [8Svzn/2/2015](NS-SR-8Svzn-2-2015.md) | 25. 1. 2018 | rozsudok | § 4 | [NS-SR-8Svzn-2-2015.md](NS-SR-8Svzn-2-2015.md) |
 | NSS SR | [1Stk/23/2022](NSS-SR-1Stk-23-2022.md) | 31. 1. 2024 | rozsudok | § 12 | [NSS-SR-1Stk-23-2022.md](NSS-SR-1Stk-23-2022.md) |
 | NSS SR | [6Ssk/70/2025](NSS-SR-6Ssk-70-2025.md) | 30. 10. 2025 | rozsudok | § 3 | [NSS-SR-6Ssk-70-2025.md](NSS-SR-6Ssk-70-2025.md) |
