@@ -27,7 +27,7 @@ Vyťažených bolo 7 judikatúrnych téz z 7 miestnych rozhodnutí.
 - *NSS SR* [6Svk/41/2023](judikatura/NSS-SR-6Svk-41-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/a3a07382-05e5-4b19-9c6c-ae64ad943169)) — 28. 8. 2024, rozsudok, citovaná pasáž
   > „najvyšší správny súd uvádza, že prijatím ustanovenia čl. III zákona č. 175/1999 Z. z. došlo k doplneniu zákona č. 229/1991 Zb. o nové ustanovenie § 11 ods. 1 písm. g). Nadobudnutím účinnosti zákona č. 175/1999 Z. z. (dňa 1. augusta 1999) toto ustanovenie (čl. III) vyvolalo účinok, a teda zmenilo znenie zákona č. 229/1991 Zb., pričom ustanovenie § 11 ods. 1 písm. g) zákona č. 229/1991 Zb. sa stalo jeho integrálnou súčasťou. „Zrušenie“ ustanovenia § 11 ods. 1 písm. g) zákona č. 229/1991 Zb. nepochybne predstavuje zmenu, a teda faktickú novelizáciu zákona č. 229/1991 Zb. Podľa § 6 ods. 1 zákona č. 400/2015 Z. z. … novelizácia právneho predpisu sa vykonáva formou priamej novelizácie.“
   >
-  > „Nestotožnil sa so záverom navrhovateľa, že úmyslom zákonodarcu zrušujúceho zákon č. 175/1999 Z. z. bola aj faktická novelizácia … zákona č. 229/1991 Zb.“
+  > „Nestotožnil sa so záverom navrhovateľa, že úmyslom zákonodarcu zrušujúceho zákon č. 175/1999 Z. z. bola aj faktická novelizácia zákona č. 229/1991 Zb.“
 
 ### [§ 12](02-zbierka-zakonov.md)
 
@@ -36,7 +36,7 @@ Vyťažených bolo 7 judikatúrnych téz z 7 miestnych rozhodnutí.
 
 ### [§ 13 — Iné akty](02-zbierka-zakonov.md)
 
-- *NS SR* [5Cdo/176/2018](judikatura/NS-SR-5Cdo-176-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/f31ca823-a662-4e2f-b131-fe7518a3f924)) — 29. 1. 2019, rozsudok, citovaná pasáž
+- *NS SR* [5Cdo/176/2018](judikatura/NS-SR-5Cdo-176-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/f31ca823-a662-4e2f-b131-fe7518a3f924)) — 29. 1. 2019, uznesenie, citovaná pasáž
   > „Nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 11/2016 zo 7. februára 2018 bol v Zbierke zákonov Slovenskej republiky vyhlásený pod č. 271/2018 Z.z. (až) dňa 27. septembra 2018, teda až týmto dňom nadobudol záväznosť (§ 19 ods. 3 s použitím § 13 písm. a/ zák. č. 400/2015 Z.z. o tvorbe právnych predpisov a o Zbierke zákonov Slovenskej republiky v znení neskorších právnych predpisov). Inak povedané, uvedený nález Ústavného súdu Slovenskej republiky nebol v dobe rozhodovania prvoinštančného i odvolacieho súdu záväzný.“
 
 ### [§ 15](02-zbierka-zakonov.md)

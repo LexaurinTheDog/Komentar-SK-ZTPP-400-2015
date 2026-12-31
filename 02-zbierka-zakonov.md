@@ -69,7 +69,7 @@ Právny význam zaradenia medzi iné akty spočíva najmä v § 19 ods. 3: iné 
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Cdo/176/2018](https://obcan.justice.sk/content/public/item/f31ca823-a662-4e2f-b131-fe7518a3f924) — 29. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-176-2018.md)
+- *NS SR* [5Cdo/176/2018](https://obcan.justice.sk/content/public/item/f31ca823-a662-4e2f-b131-fe7518a3f924) — 29. 1. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-176-2018.md)
   > „Nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 11/2016 zo 7. februára 2018 bol v Zbierke zákonov Slovenskej republiky vyhlásený pod č. 271/2018 Z.z. (až) dňa 27. septembra 2018, teda až týmto dňom nadobudol záväznosť (§ 19 ods. 3 s použitím § 13 písm. a/ zák. č. 400/2015 Z.z. o tvorbe právnych predpisov a o Zbierke zákonov Slovenskej republiky v znení neskorších právnych predpisov). Inak povedané, uvedený nález Ústavného súdu Slovenskej republiky nebol v dobe rozhodovania prvoinštančného i odvolacieho súdu záväzný.“
 
 ### § 14
